@@ -6,12 +6,20 @@ Files are kept exactly as they were issued or captured.
 
 ## A note on team names
 
-The CTF results here were earned **with 404squad** (August to October 2026), a team I
-co-founded. The team now plays as **H3ap**, the CTF team of
+Results from August to October 2026 were earned **with 404squad**, a team I
+co-founded. From November 2026 onwards, the team has played as **H3ap**, the CTF team of
 [Heap0verflow](https://www.linkedin.com/company/heap0verflow), where I'm a reverse engineer.
 It is the same team on CTFtime, [team 444694](https://ctftime.org/team/444694), with
-404squad kept as an alias. So certificates and scoreboards show **404squad**, the team's
-name at the time.
+404squad kept as an alias. Certificates and scoreboards keep the team's name at the time
+each event was played.
+
+## CTF results (with H3ap)
+
+| Event | Result | Proof |
+|:---|:---|:---|
+| niteCTF 2026 | #6 human division, #152 overall | [certificate](niteCTF/niteCTF-certificate-H3ap.png) (certificate and CTFtime list overall rank #152; #6 in human division) |
+| L3m0n CTF 2026 Qualifiers | #49 overall | [certificate](L3m0n-quals/L3m0n-CTF-2026-L3M0N26-PAR-DHBCC.pdf) |
+| BackdoorCTF 2026 | #89 overall | [certificate](BackdoorCTF/backdoorctf-2026-ranked.pdf) |
 
 ## CTF results (with 404squad)
 
