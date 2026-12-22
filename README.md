@@ -17,7 +17,7 @@ each event was played.
 
 | Event | Result | Proof |
 |:---|:---|:---|
-| niteCTF 2026 | #6 human division, #152 overall | [certificate](niteCTF/niteCTF-certificate-H3ap.png) (certificate and CTFtime list overall rank #152; #6 in human division) |
+| niteCTF 2026 | #6 human division, #152 overall | [certificate](niteCTF/niteCTF-certificate-H3ap.png) · [human scoreboard](niteCTF/human_scoreboard.webp) (certificate and CTFtime list #152 overall) |
 | L3m0n CTF 2026 Qualifiers | #49 overall | [certificate](L3m0n-quals/L3m0n-CTF-2026-L3M0N26-PAR-DHBCC.pdf) |
 | BackdoorCTF 2026 | #89 overall | [certificate](BackdoorCTF/backdoorctf-2026-ranked.pdf) |
 
